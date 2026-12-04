@@ -2,51 +2,51 @@
   "schemaVersion": 1,
   "project": {
     "name": "MØDE",
-    "audience": "Creative portfolio visitors",
+    "audience": "Portfolio visitors",
     "readerJobs": [
-      "explore-portfolio",
-      "compare-artifacts"
+      "compare-artifacts",
+      "read-evidence"
     ],
-    "constraints": "Native scroll, no wheel capture, no artificial progress; complete content visible in all modes",
+    "constraints": "Native vertical scrolling; no pinning beyond CSS sticky; transparent photo credits",
     "baseline": "semantic-document"
   },
   "evidence": [
     {
-      "id": "F5",
-      "tag": "licensed-media",
-      "source": "Original procedural SVG artwork in index.html"
+      "id": "F3",
+      "tag": "verified-evidence",
+      "source": "Five linked Pexels source pages; photographs not actual client work"
     },
     {
-      "id": "F2",
+      "id": "F4",
       "tag": "verified-sections",
-      "source": "Aura, Still and new Threshold study articles"
+      "source": "Three chapter articles in index.html"
     }
   ],
   "selections": [
     {
-      "systemId": "horizontal-editorial-gallery",
+      "systemId": "sticky-evidence-exchange",
       "role": "dominant",
       "evidenceIds": [
-        "F5",
-        "F2"
+        "F3",
+        "F4"
       ],
-      "reason": "Large studies can be compared as adjacent editorial spreads; native horizontal overflow instead of vertical-to-horizontal pinning.",
-      "fallback": "Native scroll without JS; vertical stack for mobile/reduced motion."
+      "reason": "A photograph stays in view as its matching editorial interpretation enters the viewport.",
+      "fallback": "Static inline photograph for each chapter; mobile, reduced motion and no JS use normal flow."
     }
   ],
   "rejected": [
     {
-      "systemId": "depth-parallax-theatre",
-      "reason": "No need for simulated camera movement."
+      "systemId": "horizontal-editorial-gallery",
+      "reason": "Prior version rejected; avoid repeated structure and horizontal reading."
     },
     {
-      "systemId": "typographic-disclosure",
-      "reason": "Reading copy must remain immediately accessible."
+      "systemId": "depth-parallax-theatre",
+      "reason": "No need to move or crop faces for decorative effect."
     }
   ],
   "qa": {
     "reviewedCommit": "",
-    "environment": "Browser QA workflow; manual review pending",
+    "environment": "Workflow pending",
     "checks": []
   }
 }

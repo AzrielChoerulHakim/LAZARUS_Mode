@@ -1,3 +1,3 @@
-# Mobile visual integrity
+# Mobile visual plan
 
-At 780px and below, separate hero copy from art; keep all artwork visible in its viewBox, use single-column study sequence, native details and normal anchor navigation. No fixed menu overlay or sticky gallery. Reduced motion stacks artwork at every size. Desktop gallery has direct controls, keyboard navigation and native scrollbar. QA targets 320/390 every section plus 640/768/1024/1440 and landscape, 200% text resize, spacing overrides, blocked fonts, keyboard, reverse and no-JS. Automated screenshots to qa-output; manual review and physical touch tests not yet performed.
+Cover is recomposed to heading then photo, inset omitted. At <=960px or <680px viewport height, each image remains in normal flow before/alongside relevant chapter. Reduced motion and no-JS disable sticky exchange. Dialog supports Escape and focus return. QA scripts capture 320/390 per-section screenshots, intermediate widths, desktop, landscape, reduced motion and no JS; font-blocked, text-spacing and zoom screenshots. CDN availability and manual visual quality remain unverified.

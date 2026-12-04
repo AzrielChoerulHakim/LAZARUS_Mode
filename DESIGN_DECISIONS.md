@@ -1,40 +1,40 @@
-# MØDE decision record
+# MØDE V2 / redesign from scratch
 
-Sources: project archive noir-editorial-ui.zip (README.md, index.html and main.js inspected); Lazarus Design OS AGENTS, constitution, workflow, reference study 05, scroll systems/recipes/QA, type, tone, mobile and anti-generic guidance. Original source is a conceptual digital practice, not fashion. Its film was procedural; we do not reuse film or poster. Its Aura and Still names are retained as studies, not real projects. Threshold is newly authored.
+User rejected abstract visuals; portfolio with real human photos required. Design OS: DESIGN.md, workflow, originality, typography, voice, mobile, scroll director and QA. Prior reading retained; this revision rechecked the S04 registry. Seven directions:
 
-## A / Noir exhibition
-Opening composition → Perspective → Gallery → Practice → About
+## A / Fashion folio
+Cover → Point of view → Editorial sequence → About → Credits
 
-High contrast serif title; modest sans captions; negative space. Large original procedural artworks, contrasting dark and light material. Native horizontal editorial gallery on wide screens; stacked elsewhere. Selected: foregrounds artwork without invented client history.
+Oversized fashion masthead, mixed serif and readable sans. People first; portraits and architecture. Sticky photograph exchange, normal page scroll. Selected for human-led storytelling and full-size imagery.
 
-## B / Digital dossier
-About → Disciplines → Project briefs → Credits
+## B / Model book
+Portrait → Contact sheet → Profile → Credits
 
-Document-style hierarchy, body-led reading. Small artifacts with detailed captions. Anchor navigation. Too little verified biography to justify dossier first.
+Sparse labels and image-first reading. Grid of portraits. Native image viewer. Would suggest the stock model is the actual portfolio owner.
 
-## C / Film screening
-Opening film → Film notes → Practice → About
+## C / Photographic essay
+Opening frame → Sequence → Credits
 
-Compact screen-credit typography and sparse titles. Procedural video and stills. Explicit playback. No need for bandwidth or moving media to explain still compositions.
+Essay captions and narrow prose. Full-width frames. Linear vertical scroll. Less explicit professional identity.
 
-## D / Studio notebook
-Questions → Experiments → Conclusions → About
+## D / Personal CV dossier
+Profile → Experience → Work → Credits
 
-Reading paragraphs, annotations and margin notes. Sketch-style details. Expandable notebook entries. Concept evidence is too sparse for long research essays.
+Document hierarchy and dense body text. Portrait and work thumbnails. Anchor navigation. No verified CV supplied.
 
-## E / Contact sheet
-Thumbnail index → Selected detail → About
+## E / Lookbook spread
+Cover → Three spreads → About
 
-Dense image labels, restrained title. Small repeated image tiles. Choose one artwork. Reduces the visual scale of the sculptural studies.
+Magazine double-column hierarchy. Paired fashion images. Native horizontal scroll. Reuses the previous rejected gallery logic.
 
-## F / Material triptych
-Light → Stone → Space → About
+## F / Editorial archive
+Index → Category filters → Work → About
 
-Three equally weighted editorial columns. Three independent panels. Direct comparison. Equal panels force artworks into less suitable dimensions and weaken mobile.
+Compact index typography. Thumbnail collection. Filter selection. Too few works and a commerce-like browsing feel.
 
-## G / Single-object theatre
-Hero sculpture → Form details → Other works → About
+## G / Portrait theatre
+Portrait → Statement → Selected images → About
 
-Large isolated display title, minimal prose. One dominant sculpture. Zoom and depth motion. Privileges one artwork and introduces motion unrelated to the reading task.
+Large cinematic headline with minimal body. Full-screen portrait. Mask reveal. May hide focal content and prioritizes spectacle over portfolio.
 
-Signature: native horizontal exhibition gallery, no wheel hijacking, no decorative loading, no rotating text. No additional scroll effect. Native details replace custom modal so notes are accessible without scripting. No source image claims, no credentials, no clients, no invented contact. Design-gate validators and manual review not yet run.
+Selected A: magazine cover, human focus, burgundy/ivory and three photographic chapters. One dominant mechanism, S04 sticky evidence exchange, adapted to actual image captions. No wheel capture or hidden essential prose. All photo credits visible. Native dialog for image viewing; no fabricated bio, credentials or contact. Validators and manual screenshot review pending.
