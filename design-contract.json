@@ -30,6 +30,12 @@
       "claim": "Three editorial chapters correspond to actual credited photographs and observed visual subject matter.",
       "source": "index.html and linked Pexels source descriptions",
       "status": "verified"
+    },
+    {
+      "id": "F5",
+      "claim": "Pengguna meminta palet warna berbeda dan seluruh bahasa website dalam bahasa Indonesia, tanpa mengubah struktur portofolio.",
+      "source": "Instruksi revisi pengguna, 4 Desember 2026",
+      "status": "verified"
     }
   ],
   "concepts": [
@@ -202,6 +208,13 @@
         "F2"
       ],
       "tradeoff": "No factual career timeline or real contact CTA."
+    },
+    {
+      "description": "Replace recurring ivory/burgundy with cool periwinkle, saturated ultramarine, deep ink-blue and selective acid-lime accents; preserve layout, photographs and scroll logic.",
+      "evidenceIds": [
+        "F5"
+      ],
+      "tradeoff": "A sharper contemporary editorial identity; accents reserved for contrast and focal text."
     }
   ],
   "avoid": [
@@ -221,22 +234,22 @@
   },
   "typography": {
     "spec": "TYPE_SPEC.md",
-    "contentSource": "Rebuilt index.html editorial copy",
+    "contentSource": "Copy bahasa Indonesia pada index.html",
     "specimens": [
       {
         "id": "A",
         "path": "type-specimens.html",
-        "content": "MØDE. The art of looking. Fashion, portraiture and the architecture of an image. An editorial portfolio exploring the relationship between people, clothing and space. Explore the editorial work."
+        "content": "MØDE. Cara memandang. Busana, potret, dan ruang. Tiga hal yang membentuk cara kita melihat sebuah gambar. Lihat karya pilihan"
       },
       {
         "id": "B",
         "path": "type-specimens.html",
-        "content": "MØDE. The art of looking. Fashion, portraiture and the architecture of an image. An editorial portfolio exploring the relationship between people, clothing and space. Explore the editorial work."
+        "content": "MØDE. Cara memandang. Busana, potret, dan ruang. Tiga hal yang membentuk cara kita melihat sebuah gambar. Lihat karya pilihan"
       },
       {
         "id": "C",
         "path": "type-specimens.html",
-        "content": "MØDE. The art of looking. Fashion, portraiture and the architecture of an image. An editorial portfolio exploring the relationship between people, clothing and space. Explore the editorial work."
+        "content": "MØDE. Cara memandang. Busana, potret, dan ruang. Tiga hal yang membentuk cara kita melihat sebuah gambar. Lihat karya pilihan"
       }
     ],
     "chosenId": "B",
@@ -246,44 +259,46 @@
   },
   "voice": {
     "spec": "TONE_OF_VOICE.md",
-    "language": "English",
+    "language": "Indonesian (id-ID)",
     "tone": "editorial-intellectual",
-    "audience": "Personal creative portfolio visitors",
-    "pronouns": "Neutral third person, no attributed speech",
-    "rationale": "Concrete language about pose, clothing, space and framing rather than vague luxury slogans.",
-    "source": "User brief and verified photo descriptions",
+    "audience": "Pengunjung portofolio kreatif dan calon klien Lazarus Dev di Indonesia",
+    "pronouns": "Netral, sesekali kita untuk pembacaan bersama; tanpa klaim pengalaman pribadi",
+    "rationale": "Bahasa Indonesia editorial yang konkret, mengalir dan tidak menerjemahkan slogan Inggris secara harfiah.",
+    "source": "Instruksi revisi pengguna dan deskripsi foto",
     "evidenceIds": [
       "F1",
       "F2",
       "F3",
-      "F4"
+      "F4",
+      "F5"
     ],
     "preferred": [
-      "portrait",
-      "silhouette",
-      "frame",
-      "editorial",
-      "composition"
+      "potret",
+      "gestur",
+      "siluet",
+      "ruang",
+      "sudut pandang",
+      "kurasi"
     ],
     "avoid": [
-      "world-class",
-      "award-winning",
-      "trusted by",
-      "shop",
-      "book now"
+      "terdepan",
+      "solusi inovatif",
+      "transformasi",
+      "kelas dunia",
+      "klaim pengalaman"
     ],
     "samples": [
       {
         "role": "opening",
-        "text": "The art of looking."
+        "text": "Cara memandang."
       },
       {
         "role": "evidence",
-        "text": "Three directions, curated from credited photography."
+        "text": "Tiga pendekatan visual dari foto-foto pilihan."
       },
       {
         "role": "action",
-        "text": "Explore the editorial work"
+        "text": "Lihat karya pilihan"
       }
     ],
     "approval": "editorial-draft"
@@ -309,7 +324,7 @@
   },
   "qa": {
     "commit": "",
-    "environment": "Source-level review; browser evidence pending",
+    "environment": "Revisi warna dan bahasa; audit sumber dan kontras statis, browser QA belum diverifikasi",
     "screenshots": [],
     "mobileInspections": [],
     "checks": [],

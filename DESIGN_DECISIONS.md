@@ -38,3 +38,6 @@ Portrait → Statement → Selected images → About
 Large cinematic headline with minimal body. Full-screen portrait. Mask reveal. May hide focal content and prioritizes spectacle over portfolio.
 
 Selected A: magazine cover, human focus, burgundy/ivory and three photographic chapters. One dominant mechanism, S04 sticky evidence exchange, adapted to actual image captions. No wheel capture or hidden essential prose. All photo credits visible. Native dialog for image viewing; no fabricated bio, credentials or contact. Validators and manual screenshot review pending.
+
+## Revisi palet dan bahasa — 4 Desember 2026
+Sesuai arahan pengguna, pertahankan struktur, foto, interaksi dan scroll. Ganti palet hangat dengan Periwinkle #E8EFFC, Ultramarine #2444C5, Ink Blue #14203D dan Acid Lime #D9F64C. Lime terbatas pada aksen di blok biru/gelap, bukan teks kecil di latar terang. Bahasa Indonesia editorial natural diterapkan menyeluruh. Pemeriksaan kontras statis: body 13.95:1; secondary 6.46:1; link 6.71:1; statement 6.71:1; statement highlight 6.36:1; footer 12.03:1; about secondary 5.56:1. Belum merupakan audit aksesibilitas browser.

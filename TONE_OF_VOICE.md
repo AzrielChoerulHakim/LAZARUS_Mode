@@ -1,3 +1,11 @@
-# Voice
+# Tone of voice — MØDE
 
-English editorial-intellectual, grounded in the visible photographs. Impersonal or neutral third-person descriptions; no invented client speech or experience. Opening: The art of looking. Evidence: Three directions, curated from credited photography. Action: Explore the editorial work. No sales language, unverifiable accomplishments or model endorsement. Editorial draft.
+Bahasa Indonesia, editorial-intelektual dengan kalimat alami dan spesifik. Gunakan bahasa netral atau sesekali 'kita' untuk membahas pengalaman melihat; jangan mengarang pengalaman pribadi, kredensial atau testimoni. Fokus pada gestur, siluet, busana, ruang, dan komposisi. Hindari terjemahan literal, jargon pemasaran, dan kalimat abstrak tanpa rujukan visual.
+
+Pembuka: Cara memandang.
+
+Deskripsi: Busana, potret, dan ruang. Tiga hal yang membentuk cara kita melihat sebuah gambar.
+
+Aksi: Lihat karya pilihan.
+
+Status: naskah editorial rekaan, bukan ucapan orang di foto. Seluruh navigasi, caption, teks alternatif, label aksesibilitas, dialog dan nama bab terlokalisasi.
