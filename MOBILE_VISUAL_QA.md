@@ -1,0 +1,3 @@
+# Mobile visual integrity
+
+At 780px and below, separate hero copy from art; keep all artwork visible in its viewBox, use single-column study sequence, native details and normal anchor navigation. No fixed menu overlay or sticky gallery. Reduced motion stacks artwork at every size. Desktop gallery has direct controls, keyboard navigation and native scrollbar. QA targets 320/390 every section plus 640/768/1024/1440 and landscape, 200% text resize, spacing overrides, blocked fonts, keyboard, reverse and no-JS. Automated screenshots to qa-output; manual review and physical touch tests not yet performed.

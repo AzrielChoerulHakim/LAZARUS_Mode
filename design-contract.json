@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "MØDE",
+    "audience": "Prospective Lazarus clients examining a creative practice portfolio",
+    "primaryTask": "Browse the visual work, understand its creative rationale and see how an independent digital portfolio can feel.",
+    "thesis": "An intimate exhibition of original visual studies makes the interplay of light, matter and space perceptible without making unsupported client claims."
+  },
+  "facts": [
+    {
+      "id": "F1",
+      "claim": "MØDE is an independent digital practice concept with creative direction, digital experiences, identity and motion.",
+      "source": "Project upload noir-editorial-ui.zip, index.html and README.md; inspected 4 Dec 2026",
+      "status": "verified"
+    },
+    {
+      "id": "F2",
+      "claim": "The source names Aura and Still as uncommissioned concept studies, not client work.",
+      "source": "noir-editorial-ui.zip index.html selected section and main.js content object",
+      "status": "verified"
+    },
+    {
+      "id": "F3",
+      "claim": "The user requests a portfolio showcase, not a marketplace, using Lazarus Design OS including scrolling and voice.",
+      "source": "User brief and Halfmile correction, 4 Dec 2026; current MØDE execution request",
+      "status": "verified"
+    },
+    {
+      "id": "F4",
+      "claim": "No real biography, CV, client project, contact address or approved personal voice was provided.",
+      "source": "Source archive README.md calls for replacing demo information before real publication; current brief",
+      "status": "verified"
+    },
+    {
+      "id": "F5",
+      "claim": "The three original SVG compositions in this implementation are concept artwork, including the newly added Threshold.",
+      "source": "index.html inline SVG and study captions",
+      "status": "verified"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "A",
+      "name": "Noir exhibition",
+      "contentOrder": [
+        "Opening composition",
+        "Perspective",
+        "Gallery",
+        "Practice",
+        "About"
+      ],
+      "readingGrammar": "High contrast serif title; modest sans captions; negative space",
+      "media": "Large original procedural artworks, contrasting dark and light material",
+      "interaction": "Native horizontal editorial gallery on wide screens; stacked elsewhere",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tradeoff": "Selected: foregrounds artwork without invented client history."
+    },
+    {
+      "id": "B",
+      "name": "Digital dossier",
+      "contentOrder": [
+        "About",
+        "Disciplines",
+        "Project briefs",
+        "Credits"
+      ],
+      "readingGrammar": "Document-style hierarchy, body-led reading",
+      "media": "Small artifacts with detailed captions",
+      "interaction": "Anchor navigation",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tradeoff": "Too little verified biography to justify dossier first."
+    },
+    {
+      "id": "C",
+      "name": "Film screening",
+      "contentOrder": [
+        "Opening film",
+        "Film notes",
+        "Practice",
+        "About"
+      ],
+      "readingGrammar": "Compact screen-credit typography and sparse titles",
+      "media": "Procedural video and stills",
+      "interaction": "Explicit playback",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tradeoff": "No need for bandwidth or moving media to explain still compositions."
+    },
+    {
+      "id": "D",
+      "name": "Studio notebook",
+      "contentOrder": [
+        "Questions",
+        "Experiments",
+        "Conclusions",
+        "About"
+      ],
+      "readingGrammar": "Reading paragraphs, annotations and margin notes",
+      "media": "Sketch-style details",
+      "interaction": "Expandable notebook entries",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tradeoff": "Concept evidence is too sparse for long research essays."
+    },
+    {
+      "id": "E",
+      "name": "Contact sheet",
+      "contentOrder": [
+        "Thumbnail index",
+        "Selected detail",
+        "About"
+      ],
+      "readingGrammar": "Dense image labels, restrained title",
+      "media": "Small repeated image tiles",
+      "interaction": "Choose one artwork",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tradeoff": "Reduces the visual scale of the sculptural studies."
+    },
+    {
+      "id": "F",
+      "name": "Material triptych",
+      "contentOrder": [
+        "Light",
+        "Stone",
+        "Space",
+        "About"
+      ],
+      "readingGrammar": "Three equally weighted editorial columns",
+      "media": "Three independent panels",
+      "interaction": "Direct comparison",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tradeoff": "Equal panels force artworks into less suitable dimensions and weaken mobile."
+    },
+    {
+      "id": "G",
+      "name": "Single-object theatre",
+      "contentOrder": [
+        "Hero sculpture",
+        "Form details",
+        "Other works",
+        "About"
+      ],
+      "readingGrammar": "Large isolated display title, minimal prose",
+      "media": "One dominant sculpture",
+      "interaction": "Zoom and depth motion",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tradeoff": "Privileges one artwork and introduces motion unrelated to the reading task."
+    }
+  ],
+  "selection": {
+    "conceptId": "A",
+    "reason": "Artwork-centered exhibition makes the existing concept's visual thinking the primary content, distinct from Halfmile's street-poster narrative."
+  },
+  "signature": {
+    "description": "A native editorial gallery allows a large artwork and part of the adjacent composition to be seen at once, with explicit previous/next controls and complete study notes.",
+    "evidenceIds": [
+      "F2",
+      "F3",
+      "F5"
+    ],
+    "benefit": "Encourages direct comparison of visual directions while keeping reading and interaction under visitor control.",
+    "fallback": "Native horizontal overflow without JS on desktop; normal vertical sequence for mobile and reduced motion; details remain native."
+  },
+  "decisions": [
+    {
+      "description": "Use original SVG artworks instead of sourcing borrowed photography or copying historical film assets.",
+      "evidenceIds": [
+        "F1",
+        "F4",
+        "F5"
+      ],
+      "tradeoff": "No live-action imagery, but no external artwork dependency or false attribution."
+    },
+    {
+      "description": "Preserve Aura and Still as concept names; add Threshold as a newly authored study.",
+      "evidenceIds": [
+        "F2",
+        "F5"
+      ],
+      "tradeoff": "More variety while explicitly avoiding commissioned-work claims."
+    },
+    {
+      "description": "Prefer native horizontal overflow to scroll pinning or wheel remapping.",
+      "evidenceIds": [
+        "F3",
+        "F5"
+      ],
+      "tradeoff": "Less cinematic forced choreography but predictable interaction and fallback."
+    }
+  ],
+  "avoid": [
+    "Liquid glass cards as default",
+    "Rotating slogan timers",
+    "Fabricated client work",
+    "Placeholder email",
+    "Marketplace structure",
+    "Forced wheel capture"
+  ],
+  "comparison": {
+    "projects": [
+      "Original MØDE archive",
+      "Halfmile portfolio revision"
+    ],
+    "note": "MØDE uses an exhibition with horizontal gallery and sculptural art rather than the original service grid or Halfmile's vertical photo sequence. Independent rendered comparison pending."
+  },
+  "typography": {
+    "spec": "TYPE_SPEC.md",
+    "contentSource": "index.html editorial draft, source title adapted from noir-editorial-ui.zip",
+    "specimens": [
+      {
+        "id": "A",
+        "path": "type-specimens.html",
+        "content": "Form follows feeling. A practice concerned with light, material and the spaces between them. Three independent studies in visual direction. View the work."
+      },
+      {
+        "id": "B",
+        "path": "type-specimens.html",
+        "content": "Form follows feeling. A practice concerned with light, material and the spaces between them. Three independent studies in visual direction. View the work."
+      },
+      {
+        "id": "C",
+        "path": "type-specimens.html",
+        "content": "Form follows feeling. A practice concerned with light, material and the spaces between them. Three independent studies in visual direction. View the work."
+      }
+    ],
+    "chosenId": "B",
+    "reason": "Optical high-contrast serif with restrained text measure and clear sans labels supports the gallery without importing the original type pairing.",
+    "fontRights": "Bodoni Moda and DM Sans are SIL OFL 1.1, verified via Google Fonts repository OFL files; hosted Google Fonts CSS, no redistributed font binaries.",
+    "fallback": "Georgia / Times New Roman / serif; Arial / sans-serif."
+  },
+  "voice": {
+    "spec": "TONE_OF_VOICE.md",
+    "language": "English",
+    "tone": "editorial-intellectual",
+    "audience": "Prospective design clients and creative collaborators",
+    "pronouns": "Neutral third person and impersonal editorial copy, no invented first-person quotes",
+    "rationale": "Concrete observations about visual form and material rather than general claims of excellence. Original phrase retained; all studies explicitly uncommissioned.",
+    "source": "noir-editorial-ui.zip, user portfolio brief and newly authored concept artworks",
+    "evidenceIds": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "preferred": [
+      "light",
+      "material",
+      "form",
+      "study",
+      "space"
+    ],
+    "avoid": [
+      "world-class",
+      "trusted by",
+      "award-winning",
+      "guaranteed",
+      "transform your business"
+    ],
+    "samples": [
+      {
+        "role": "opening",
+        "text": "Form follows feeling."
+      },
+      {
+        "role": "evidence",
+        "text": "Each begins with a question about how an image is perceived."
+      },
+      {
+        "role": "action",
+        "text": "View the work"
+      }
+    ],
+    "approval": "editorial-draft"
+  },
+  "mobile": {
+    "spec": "MOBILE_VISUAL_QA.md",
+    "readingOrder": "Header, hero text, Aura artwork, perspective, study sequence, practice, concept provenance",
+    "illustrationPolicy": "SVG compositions are responsive and retain their entire viewBox; avoid essential text overlays.",
+    "motionFallback": "Native stacked study sequence under 780px or reduced motion; no pinning. Native details remain functional without JS.",
+    "riskAreas": [
+      "Hero headline at 320px and fallback serif",
+      "Long menu labels",
+      "Art aspect ratio and study captions",
+      "Horizontal focus reveal on desktop",
+      "Expanded study details"
+    ],
+    "sections": [
+      "hero",
+      "perspective",
+      "work",
+      "practice",
+      "about"
+    ]
+  },
+  "qa": {
+    "commit": "",
+    "environment": "Source written and committed; automated browser workflow configured; manual screenshot review not yet performed.",
+    "screenshots": [],
+    "mobileInspections": [],
+    "checks": [],
+    "reviews": [],
+    "independentReview": {
+      "status": "not-tested",
+      "notes": "No independent reviewer."
+    }
+  }
+}

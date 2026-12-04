@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "MØDE",
+    "audience": "Creative portfolio visitors",
+    "readerJobs": [
+      "explore-portfolio",
+      "compare-artifacts"
+    ],
+    "constraints": "Native scroll, no wheel capture, no artificial progress; complete content visible in all modes",
+    "baseline": "semantic-document"
+  },
+  "evidence": [
+    {
+      "id": "F5",
+      "tag": "licensed-media",
+      "source": "Original procedural SVG artwork in index.html"
+    },
+    {
+      "id": "F2",
+      "tag": "verified-sections",
+      "source": "Aura, Still and new Threshold study articles"
+    }
+  ],
+  "selections": [
+    {
+      "systemId": "horizontal-editorial-gallery",
+      "role": "dominant",
+      "evidenceIds": [
+        "F5",
+        "F2"
+      ],
+      "reason": "Large studies can be compared as adjacent editorial spreads; native horizontal overflow instead of vertical-to-horizontal pinning.",
+      "fallback": "Native scroll without JS; vertical stack for mobile/reduced motion."
+    }
+  ],
+  "rejected": [
+    {
+      "systemId": "depth-parallax-theatre",
+      "reason": "No need for simulated camera movement."
+    },
+    {
+      "systemId": "typographic-disclosure",
+      "reason": "Reading copy must remain immediately accessible."
+    }
+  ],
+  "qa": {
+    "reviewedCommit": "",
+    "environment": "Browser QA workflow; manual review pending",
+    "checks": []
+  }
+}

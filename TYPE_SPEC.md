@@ -1,0 +1,3 @@
+# Type specification
+
+Three monochrome same-copy alternatives in type-specimens.html: A restrained sans, B expressive optical Bodoni Moda, C density-led split text. Select B: the title acts as a visual counterweight to the sculpture. Body and controls DM Sans, base 1rem / 1.65. Display Bodoni Moda 400 and italic, optical sizing enabled, responsive clamp and wrap. Fallback Georgia / Times New Roman / Arial. Both fonts verified SIL OFL 1.1 via https://raw.githubusercontent.com/google/fonts/main/ofl/bodonimoda/OFL.txt and https://raw.githubusercontent.com/google/fonts/main/ofl/dmsans/OFL.txt . No redistribution of binaries. Font-blocked, zoom, text-spacing screenshots are scripted; visual review pending.
