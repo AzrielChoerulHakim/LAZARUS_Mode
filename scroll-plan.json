@@ -1,52 +1,60 @@
 {
   "schemaVersion": 1,
   "project": {
-    "name": "MØDE",
-    "audience": "Portfolio visitors",
+    "name": "M\u00d8DE demo",
+    "audience": "Visitors exploring a fictional creative portfolio demonstration",
     "readerJobs": [
       "compare-artifacts",
       "read-evidence"
     ],
-    "constraints": "Native vertical scrolling; no pinning beyond CSS sticky; transparent photo credits",
+    "constraints": "Preserve original interaction, native semantic document flow and transparent source credits.",
     "baseline": "semantic-document"
   },
   "evidence": [
     {
-      "id": "F3",
-      "tag": "verified-evidence",
-      "source": "Five linked Pexels source pages; photographs not actual client work"
-    },
-    {
-      "id": "F4",
-      "tag": "verified-sections",
-      "source": "Three chapter articles in index.html"
+      "id": "source-current",
+      "claim": "Three named chapter articles and licensed Pexels photo credits in index.html",
+      "source": "index.html, existing implementation at pinned baseline",
+      "status": "verified",
+      "tags": [
+        "verified-evidence",
+        "verified-sections"
+      ]
     }
   ],
   "selections": [
     {
       "systemId": "sticky-evidence-exchange",
-      "role": "dominant",
       "evidenceIds": [
-        "F3",
-        "F4"
+        "source-current"
       ],
-      "reason": "A photograph stays in view as its matching editorial interpretation enters the viewport.",
-      "fallback": "Static inline photograph for each chapter; mobile, reduced motion and no JS use normal flow."
+      "why": "Existing image stage supports comparison of the three editorial studies.",
+      "readerBenefit": "A reader can reference the corresponding image while reading its interpretation.",
+      "implementation": "Existing media-query-gated sticky stage swaps active image by current chapter.",
+      "stateSource": "Scroll handler selects chapter from its bounding rectangle and updates state.",
+      "sourceBasis": "authorized-implementation-inspected",
+      "sourceDescription": "Existing demo index.html source, CSS and JavaScript inspected; no newly borrowed code.",
+      "rejectionConsidered": "No horizontal gallery or decorative parallax obscuring faces.",
+      "nonTransferable": [
+        "Original third-party brand and typography",
+        "Original third-party artwork and exact spatial composition"
+      ],
+      "fallback": {
+        "noJs": "Each chapter keeps its inline photograph and credit.",
+        "reducedMotion": "Sticky stage is disabled, inline chapters retain complete imagery.",
+        "mobile": "Single-column inline chapters preserve captions and direct controls."
+      }
     }
   ],
   "rejected": [
     {
       "systemId": "horizontal-editorial-gallery",
-      "reason": "Prior version rejected; avoid repeated structure and horizontal reading."
-    },
-    {
-      "systemId": "depth-parallax-theatre",
-      "reason": "No need to move or crop faces for decorative effect."
+      "reason": "No horizontal gallery or decorative parallax obscuring faces."
     }
   ],
   "qa": {
     "reviewedCommit": "",
-    "environment": "Workflow pending",
+    "environment": "Pending current visual QA; historical evidence not asserted",
     "checks": []
   }
 }

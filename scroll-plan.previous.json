@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "M\u00d8DE",
+    "audience": "Portfolio visitors",
+    "readerJobs": [
+      "compare-artifacts",
+      "read-evidence"
+    ],
+    "constraints": "Native vertical scrolling; no pinning beyond CSS sticky; transparent photo credits",
+    "baseline": "semantic-document"
+  },
+  "evidence": [
+    {
+      "id": "F3",
+      "tag": "verified-evidence",
+      "source": "Five linked Pexels source pages; photographs not actual client work"
+    },
+    {
+      "id": "F4",
+      "tag": "verified-sections",
+      "source": "Three chapter articles in index.html"
+    }
+  ],
+  "selections": [
+    {
+      "systemId": "sticky-evidence-exchange",
+      "role": "dominant",
+      "evidenceIds": [
+        "F3",
+        "F4"
+      ],
+      "reason": "A photograph stays in view as its matching editorial interpretation enters the viewport.",
+      "fallback": "Static inline photograph for each chapter; mobile, reduced motion and no JS use normal flow."
+    }
+  ],
+  "rejected": [
+    {
+      "systemId": "horizontal-editorial-gallery",
+      "reason": "Prior version rejected; avoid repeated structure and horizontal reading."
+    },
+    {
+      "systemId": "depth-parallax-theatre",
+      "reason": "No need to move or crop faces for decorative effect."
+    }
+  ],
+  "qa": {
+    "reviewedCommit": "",
+    "environment": "Workflow pending",
+    "checks": []
+  }
+}

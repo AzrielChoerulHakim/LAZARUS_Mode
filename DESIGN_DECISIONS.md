@@ -41,3 +41,16 @@ Selected A: magazine cover, human focus, burgundy/ivory and three photographic c
 
 ## Revisi palet dan bahasa — 4 Desember 2026
 Sesuai arahan pengguna, pertahankan struktur, foto, interaksi dan scroll. Ganti palet hangat dengan Periwinkle #E8EFFC, Ultramarine #2444C5, Ink Blue #14203D dan Acid Lime #D9F64C. Lime terbatas pada aksen di blok biru/gelap, bukan teks kecil di latar terang. Bahasa Indonesia editorial natural diterapkan menyeluruh. Pemeriksaan kontras statis: body 13.95:1; secondary 6.46:1; link 6.71:1; statement 6.71:1; statement highlight 6.36:1; footer 12.03:1; about secondary 5.56:1. Belum merupakan audit aksesibilitas browser.
+
+
+## Visual polish — 2026-12-17
+Tighten masthead and move the fashion image closer to the opening fold; improve visual editorial rhythm.
+Retain the established palette, font families, source attribution, content and all existing interaction logic. This is a scoped composition revision, not a catalogue identity change.
+
+### Source delivery — 2026-12-17
+Owner explicitly requested direct main source commit on 2026-12-17 after being informed of incomplete predeployment QA; not a release-ready certification. Automatic deployment may follow.
+
+- Scoped core geometry and interaction passed at 320, 390, 1440 and 844x390; mobile reverse, text resize, spacing and reduced-motion checks passed.
+- Formal predeployment gate incomplete; no independent visual verification or full release sign-off.
+- User explicitly instructed direct main source commit despite disclosed gaps.
+- Rollback baseline: `3bd77c96f1b4e4cc72378ef440e3a879781f35c9`. Revert the polish commit rather than force-push.
